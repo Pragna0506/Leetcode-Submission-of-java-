@@ -57,6 +57,7 @@
 | [0007-reverse-integer](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Recursion
@@ -107,6 +108,7 @@
 | [0045-jump-game-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -224,4 +226,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
