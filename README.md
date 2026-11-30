@@ -29,6 +29,7 @@
 | [0057-insert-interval](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
+| [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -85,6 +86,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## String
 |  |
@@ -160,6 +162,7 @@
 | [0047-permutations-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Backtracking
