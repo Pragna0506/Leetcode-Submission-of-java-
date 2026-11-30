@@ -28,6 +28,7 @@
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -98,6 +99,7 @@
 | [0043-multiply-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -171,6 +173,7 @@
 | [0052-n-queens-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 ## Trie
 |  |
 | ------- |
@@ -191,6 +194,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String Matching
 |  |
@@ -249,4 +253,8 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
