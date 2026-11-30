@@ -27,6 +27,7 @@
 | [0055-jump-game](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0057-insert-interval) |
+| [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -169,6 +170,7 @@
 | [0051-n-queens](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 ## Trie
 |  |
 | ------- |
@@ -243,4 +245,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0070-climbing-stairs) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
