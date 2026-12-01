@@ -66,6 +66,7 @@
 | [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0070-climbing-stairs) |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Recursion
@@ -137,6 +138,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -253,6 +255,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -274,4 +277,24 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0094-binary-tree-inorder-traversal) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
