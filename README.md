@@ -104,6 +104,7 @@
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -119,6 +120,7 @@
 | [0055-jump-game](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
