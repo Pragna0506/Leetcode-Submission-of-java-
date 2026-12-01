@@ -55,6 +55,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0092-reverse-linked-list-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0092-reverse-linked-list-ii) |
 ## Math
 |  |
 | ------- |
