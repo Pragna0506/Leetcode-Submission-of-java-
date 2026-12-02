@@ -207,6 +207,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
+| [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -214,6 +215,7 @@
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
+| [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String Matching
 |  |
@@ -284,6 +286,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
+| [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
 ## Number Theory
 |  |
 | ------- |
@@ -309,4 +312,8 @@
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
