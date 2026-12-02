@@ -31,6 +31,7 @@
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0090-subsets-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -44,6 +45,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0041-first-missing-positive](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
+| [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -108,6 +110,7 @@
 | [0058-length-of-last-word](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
+| [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -171,6 +174,7 @@
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Backtracking
@@ -216,6 +220,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String Matching
 |  |
@@ -316,4 +321,9 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
