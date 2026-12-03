@@ -212,6 +212,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
+| [0102-binary-tree-level-order-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0102-binary-tree-level-order-traversal) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -292,6 +293,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
+| [0102-binary-tree-level-order-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0102-binary-tree-level-order-traversal) |
 ## Number Theory
 |  |
 | ------- |
@@ -321,6 +323,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
+| [0102-binary-tree-level-order-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0102-binary-tree-level-order-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
