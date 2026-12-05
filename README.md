@@ -133,6 +133,7 @@
 | [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -224,6 +225,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -234,6 +236,7 @@
 | [0100-same-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -311,6 +314,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Number Theory
 |  |
 | ------- |
@@ -361,4 +365,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
