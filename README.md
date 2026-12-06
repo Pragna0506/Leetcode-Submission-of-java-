@@ -94,6 +94,7 @@
 | [0042-trapping-rain-water](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0125-valid-palindrome) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -112,6 +113,7 @@
 | [0058-length-of-last-word](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
+| [0125-valid-palindrome](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0125-valid-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
