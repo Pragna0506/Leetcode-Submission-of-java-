@@ -115,6 +115,7 @@
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0131-palindrome-partitioning) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -137,6 +138,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0131-palindrome-partitioning) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -202,6 +204,7 @@
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0131-palindrome-partitioning) |
 ## Trie
 |  |
 | ------- |
