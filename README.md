@@ -69,6 +69,7 @@
 | [0092-reverse-linked-list-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
 | [0147-insertion-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
 ## Math
 |  |
 | ------- |
@@ -106,6 +107,7 @@
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -172,6 +174,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
 ## Simulation
 |  |
 | ------- |
@@ -203,6 +206,7 @@
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -424,4 +428,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
