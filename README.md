@@ -42,6 +42,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -57,6 +58,7 @@
 | [0139-word-break](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
@@ -187,6 +189,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0043-multiply-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
