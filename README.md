@@ -36,6 +36,7 @@
 | [0135-candy](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0139-word-break) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -83,6 +84,7 @@
 | [0069-sqrtx](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -241,6 +243,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
