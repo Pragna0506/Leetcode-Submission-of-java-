@@ -253,6 +253,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0155-min-stack) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -313,6 +314,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0155-min-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
