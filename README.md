@@ -38,6 +38,7 @@
 | [0139-word-break](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0152-maximum-product-subarray) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -179,6 +180,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0069-sqrtx) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
