@@ -40,6 +40,7 @@
 | [0152-maximum-product-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0162-find-peak-element) |
+| [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -226,6 +227,7 @@
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -455,4 +457,16 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
