@@ -64,6 +64,7 @@
 | [0139-word-break](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0166-fraction-to-recurring-decimal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0166-fraction-to-recurring-decimal) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2301-match-substring-after-replacement) |
@@ -95,6 +96,7 @@
 | [0070-climbing-stairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0166-fraction-to-recurring-decimal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0166-fraction-to-recurring-decimal) |
 | [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -150,6 +152,7 @@
 | [0139-word-break](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0165-compare-version-numbers) |
+| [0166-fraction-to-recurring-decimal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0166-fraction-to-recurring-decimal) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2301-match-substring-after-replacement) |
