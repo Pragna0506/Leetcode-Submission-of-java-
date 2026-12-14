@@ -42,6 +42,7 @@
 | [0162-find-peak-element](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0198-house-robber](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0198-house-robber) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -182,6 +183,7 @@
 | [0131-palindrome-partitioning](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0198-house-robber) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
