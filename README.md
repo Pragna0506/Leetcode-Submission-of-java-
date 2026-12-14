@@ -46,6 +46,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
@@ -185,6 +186,7 @@
 | [0152-maximum-product-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0198-house-robber) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Manacher
@@ -381,6 +383,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Tree
 |  |
 | ------- |
