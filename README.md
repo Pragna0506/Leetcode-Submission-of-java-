@@ -159,6 +159,7 @@
 | [0168-excel-sheet-column-title](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0168-excel-sheet-column-title) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1844-replace-all-digits-with-characters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -186,6 +187,7 @@
 | [0152-maximum-product-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0198-house-robber) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -233,6 +235,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0135-candy) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
