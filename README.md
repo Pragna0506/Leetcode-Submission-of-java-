@@ -283,6 +283,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0173-binary-search-tree-iterator) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -302,6 +303,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0199-binary-tree-right-side-view) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
@@ -346,6 +348,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0173-binary-search-tree-iterator) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -403,6 +406,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0199-binary-tree-right-side-view) |
 ## Number Theory
 |  |
@@ -429,6 +433,7 @@
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0098-validate-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0173-binary-search-tree-iterator) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -496,4 +501,8 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
