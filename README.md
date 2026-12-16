@@ -43,6 +43,7 @@
 | [0164-maximum-gap](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -321,6 +322,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2097-valid-arrangement-of-pairs) |
@@ -393,6 +395,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Tree
 |  |
@@ -444,11 +447,13 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
