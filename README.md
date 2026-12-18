@@ -101,6 +101,7 @@
 | [0029-divide-two-integers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
+| [0067-add-binary](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0096-unique-binary-search-trees) |
@@ -158,6 +159,7 @@
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0125-valid-palindrome) |
@@ -230,6 +232,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -403,6 +406,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0136-single-number) |
