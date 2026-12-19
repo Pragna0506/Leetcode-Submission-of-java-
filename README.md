@@ -84,6 +84,7 @@
 | [0002-add-two-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0061-rotate-list) |
@@ -231,6 +232,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
 ## Simulation
@@ -523,6 +525,7 @@
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
 ## Bucket Sort
 |  |
@@ -548,4 +551,12 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
