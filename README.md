@@ -103,6 +103,7 @@
 | [0009-palindrome-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0043-multiply-strings) |
+| [0060-permutation-sequence](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0069-sqrtx) |
@@ -123,6 +124,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0025-reverse-nodes-in-k-group) |
+| [0060-permutation-sequence](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0060-permutation-sequence) |
 ## Two Pointers
 |  |
 | ------- |
