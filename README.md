@@ -52,6 +52,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2301-match-substring-after-replacement) |
@@ -310,6 +311,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0173-binary-search-tree-iterator) |
+| [2104-sum-of-subarray-ranges](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -388,6 +390,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2104-sum-of-subarray-ranges) |
 ## Algorithm X
 |  |
 | ------- |
