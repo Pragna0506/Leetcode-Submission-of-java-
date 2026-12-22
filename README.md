@@ -68,6 +68,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0041-first-missing-positive](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0041-first-missing-positive) |
@@ -102,6 +103,7 @@
 | [0002-add-two-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0060-permutation-sequence) |
@@ -155,6 +157,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0010-regular-expression-matching) |
+| [0012-integer-to-roman](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0020-valid-parentheses) |
