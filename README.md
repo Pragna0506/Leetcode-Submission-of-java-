@@ -171,6 +171,7 @@
 | [0058-length-of-last-word](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0125-valid-palindrome) |
@@ -312,6 +313,7 @@
 | [0020-valid-parentheses](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
