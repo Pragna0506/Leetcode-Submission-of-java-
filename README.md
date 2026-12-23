@@ -30,6 +30,7 @@
 | [0057-insert-interval](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
@@ -145,6 +146,7 @@
 | [0031-next-permutation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
@@ -286,6 +288,7 @@
 | [0047-permutations-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0148-sort-list) |
@@ -418,6 +421,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0075-sort-colors) |
 ## Combinatorics
 |  |
 | ------- |
@@ -586,4 +590,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
