@@ -29,6 +29,7 @@
 | [0056-merge-intervals](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0088-merge-sorted-array) |
@@ -73,6 +74,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0041-first-missing-positive](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0160-intersection-of-two-linked-lists) |
@@ -439,6 +441,7 @@
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1992-find-all-groups-of-farmland) |
