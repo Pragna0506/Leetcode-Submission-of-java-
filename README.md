@@ -48,6 +48,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -121,6 +122,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0168-excel-sheet-column-title) |
+| [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
@@ -475,6 +477,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -576,6 +579,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Li Chao Tree
 |  |
@@ -601,4 +605,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
