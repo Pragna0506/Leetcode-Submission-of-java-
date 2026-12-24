@@ -121,6 +121,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0168-excel-sheet-column-title) |
+| [0319-bulb-switcher](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -596,4 +597,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
