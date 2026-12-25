@@ -81,6 +81,7 @@
 | [0141-linked-list-cycle](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0166-fraction-to-recurring-decimal) |
+| [0205-isomorphic-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0205-isomorphic-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [2262-total-appeal-of-a-string](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/2295-replace-elements-in-an-array) |
@@ -193,6 +194,7 @@
 | [0165-compare-version-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0165-compare-version-numbers) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0168-excel-sheet-column-title) |
+| [0205-isomorphic-strings](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0205-isomorphic-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
