@@ -124,6 +124,7 @@
 | [0168-excel-sheet-column-title](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0168-excel-sheet-column-title) |
 | [0204-count-primes](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -376,6 +377,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1992-find-all-groups-of-farmland) |
@@ -449,6 +451,7 @@
 | [0078-subsets](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0672-bulb-switcher-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -510,6 +513,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Pragna0506/Leetcode-Submission-of-java-/tree/master/1992-find-all-groups-of-farmland) |
